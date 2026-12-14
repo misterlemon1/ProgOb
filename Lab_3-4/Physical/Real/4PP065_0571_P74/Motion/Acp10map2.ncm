@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version=4.5.2.102?>
+<NcMapping NcSwId="ACP10" DisabledNodesAreHidden="False">
+  <NcObject Name="gAxis01" Channel="1" Disabled="FALSE" ModuleDisabled="FALSE" />
+  <NcObject Name="gAxis02" Channel="1" Disabled="FALSE" ModuleDisabled="FALSE" />
+  <NcObject Name="Name" Channel="1" Disabled="FALSE" ModuleDisabled="FALSE" />
+</NcMapping>
